@@ -15,26 +15,9 @@ The study evaluates **three in-domain and six cross-dataset directions** across 
 
 ## 1. Architecture
 
-~~~mermaid
-flowchart LR
-    V["Video"] --> X["X3D-M"]
-    V --> H["Frozen HSEmotion"]
-    H --> GV["Video GRU + Temporal Attention"]
-    X --> AV["Artifact score Av"]
-    GV --> EV["Emotion-based detection score Ev"]
-    W["Audio"] --> AA0["AASIST"]
-    W --> E["Frozen emotion2vec+ seed"]
-    E --> GA["Audio GRU + Temporal Attention"]
-    AA0 --> AA["Artifact score Aa"]
-    GA --> EA["Emotion-based detection score Ea"]
-    AV --> AF["Artifact OR"]
-    AA --> AF
-    EV --> EF["Emotion OR"]
-    EA --> EF
-    AF --> F["Learned final score fusion"]
-    EF --> F
-    F --> P["P(fake)"]
-~~~
+![HiEAF architecture with video and audio artifact branches, emotion-based temporal heads, and hierarchical score fusion](docs/figures/figure1_architecture.png)
+
+*Figure 1. HiEAF combines artifact and emotion-based detection scores through hierarchical score fusion. The audio emotion encoder shown as emotion2vec uses the emotion2vec+ seed checkpoint in this study.*
 
 | Component | Input and processing | Training and output |
 | --- | --- | --- |
@@ -55,8 +38,8 @@ $$
 $$
 P(\mathrm{fake})=
 \sigma\!\left[
-w_A\operatorname{logit}(\widetilde{A})
-+w_E\operatorname{logit}(\widetilde{E})+b
+w_A\,\mathrm{logit}(\widetilde{A})
++w_E\,\mathrm{logit}(\widetilde{E})+b
 \right].
 $$
 
