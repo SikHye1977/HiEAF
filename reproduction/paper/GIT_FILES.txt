@@ -1,0 +1,16 @@
+# Explicit source/document paths for the reproduction release.
+reproduction/paper/README.md
+reproduction/paper/build_package.py
+reproduction/paper/reproduce.py
+reproduction/paper/test_reproduce.py
+reproduction/paper/requirements.txt
+reproduction/paper/GIT_FILES.txt
+reproduction/paper/RELEASE_INDEX.json
+scripts/trainable_or_3way/prepare_subset.py
+requirements-windows.txt
+requirements-windows.lock.txt
+README.md
+QUICKSTART.md
+.gitignore
+# Existing committed scripts/src/configs/workstation_sources remain required.
+# Do not stage unrelated working-tree changes, reports, weights, media or caches.

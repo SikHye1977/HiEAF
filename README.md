@@ -174,6 +174,21 @@ Follow each provider's access and usage conditions. Original media are not distr
 - [emotion2vec+ seed](https://huggingface.co/emotion2vec/emotion2vec_plus_seed)
 - [Official MSOC code](https://github.com/bok-bok/MSOC), [MSOC source checksums](scripts/msoc_baseline/upstream.lock.json)
 
-Paper citation details and distribution locations for public weights, splits, and predictions will be added once finalized. This documentation describes completed research runs; it does not imply that a paper DOI or a complete public reproduction bundle is already available.
+## 8. Reproduction release
 
-Last updated: **2026-11-30**.
+[Reproduction package instructions](reproduction/paper/README.md) separate Git code
+from three external archives: fixed metadata/predictions, selected model assets,
+and supplementary evidence. The portable evaluator verifies original hashes and
+sample IDs before recomputing ROC-AUC, Fake F1 and Real FPR from saved predictions.
+
+The prepared local release covers all 54 HiEAF/X3A-family main comparison rows.
+MSOC code and its previously audited nine-row summary are preserved; the original
+MSOC prediction ZIP and three checkpoints are currently unavailable locally.
+Missing predictions are reported explicitly rather than replaced with summary values.
+See the [release index](reproduction/paper/RELEASE_INDEX.json) for archive checksums
+and scope. This is an evaluation release, not a guarantee of identical retraining.
+
+Public distribution locations and paper citation details will be added once finalized.
+No public release or paper DOI is implied by the prepared local archives.
+
+Last updated: **2026-12-01**.

@@ -310,4 +310,14 @@ if ($LASTEXITCODE -ne 0) { throw 'Check the prerequisite analysis results' }
 
 Keep re-evaluation of exact historical results distinct from retraining in a new environment, and store new results separately from the original manuscript results.
 
-Last updated: **2026-11-30**.
+## 8. Recompute manuscript tables without model inference
+
+Use the [separate reproduction package](reproduction/paper/README.md). Extract its
+three archives together, then use `reproduction/paper/reproduce.py verify` to check
+hashes and cohort membership. The `evaluate` command recomputes main point metrics
+from saved predictions into a new output directory; it does not run the models.
+Current MSOC predictions are missing locally, so the 54 available HiEAF/X3A-family
+rows require explicit `--available-only` and are reported as partial coverage of
+the full 63-row comparison. See the package README for exact commands and scope.
+
+Last updated: **2026-12-01**.

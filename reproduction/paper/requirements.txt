@@ -1,0 +1,4 @@
+# CPU-only reproduction from saved predictions; Python 3.10 recommended.
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.5.2

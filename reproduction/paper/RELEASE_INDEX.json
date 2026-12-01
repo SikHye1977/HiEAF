@@ -1,0 +1,311 @@
+{
+  "format": "hieaf_paper_distribution_index_v1",
+  "date": "2026-12-01",
+  "source_commit": "68d1a4e8c12a45eb770ab13a64b1460447e37f2e",
+  "source_commit_after_title_rewrite": "c98fa8ad6be7b09aa63e8faae24f40877024aea5",
+  "source_commit_note": "The archived source revision precedes a title-only history rewrite. All commit trees were preserved; existing archive hashes are unchanged.",
+  "status": "PACKAGED_WITH_DECLARED_MISSING_MSOC_ASSETS",
+  "public_download_url": null,
+  "archives": [
+    {
+      "file": "HiEAF_core_20261201.zip",
+      "bytes": 128661701,
+      "sha256": "ed73d425a2f4115b982942534fc5622726167ae135b20171c1c78fa1529cc287",
+      "part": "core",
+      "files": 435
+    },
+    {
+      "file": "HiEAF_models_20261201.zip",
+      "bytes": 1009789276,
+      "sha256": "d3900a919417b3431e61fece36a270aa2553d304ca952f5a6c2ad6a43df3f6ad",
+      "part": "models",
+      "files": 261
+    },
+    {
+      "file": "HiEAF_supplementary_20261201.zip",
+      "bytes": 827930082,
+      "sha256": "60c66161ad2819336327beeae0c7137753307bd439fc4782dd66944d82b50ec0",
+      "part": "supplementary",
+      "files": 2833
+    }
+  ],
+  "package_sha256": "05d525855f2932941edcc620730f2fad54031129939d9fe51433bba57fe2c913",
+  "total_files": 3529,
+  "unpacked_bytes": 3910844093,
+  "conditions": {
+    "A": "historical B: stored X3D BN, FP32",
+    "B": "historical C: per-video X3D BN, FP32"
+  },
+  "cohorts": {
+    "FAV/train": {
+      "path": "cohorts/FAV/train.jsonl",
+      "n": 14724,
+      "clip_counts": {
+        "1": 14472,
+        "0": 252
+      },
+      "ids_labels_sha256": "7533b70a59a67b5b57baebb3dc4bb794cf2ead0e71e6b9276b72901b523a5079"
+    },
+    "FAV/dev": {
+      "path": "cohorts/FAV/dev.jsonl",
+      "n": 3147,
+      "clip_counts": {
+        "1": 3093,
+        "0": 54
+      },
+      "ids_labels_sha256": "96a658bdae408ceeaf13fdafa0c30c0a98fa8e038974371e6faf306a40a2ed4d"
+    },
+    "FAV/test": {
+      "path": "cohorts/FAV/test.jsonl",
+      "n": 3126,
+      "clip_counts": {
+        "1": 3066,
+        "0": 60
+      },
+      "ids_labels_sha256": "c65074bf4c2080fded92037f9b2c379c4d8e1f9b5cb108fb42c0271ad5c1c867"
+    },
+    "AVDF1M/train": {
+      "path": "cohorts/AVDF1M/train.jsonl",
+      "n": 14724,
+      "clip_counts": {
+        "1": 11017,
+        "0": 3707
+      },
+      "ids_labels_sha256": "d72f23ae6493e919ec472d399dc9ef002554ad2c2dd00b937a6d6fee91c0a933"
+    },
+    "AVDF1M/dev": {
+      "path": "cohorts/AVDF1M/dev.jsonl",
+      "n": 3147,
+      "clip_counts": {
+        "0": 792,
+        "1": 2355
+      },
+      "ids_labels_sha256": "d20aecf170c9ab48d571f17c9136580d009cfb4b6842606922adbdf0b6db5448"
+    },
+    "AVDF1M/test": {
+      "path": "cohorts/AVDF1M/test.jsonl",
+      "n": 120327,
+      "clip_counts": {
+        "1": 90278,
+        "0": 30049
+      },
+      "ids_labels_sha256": "55d60d73072567ecc438ef4796fafd602e8c06048a3ee40a9b500fa6dde23a35"
+    },
+    "PGF/train": {
+      "path": "cohorts/PGF/train.jsonl",
+      "n": 9948,
+      "clip_counts": {
+        "1": 9419,
+        "0": 529
+      },
+      "ids_labels_sha256": "efde33d4eaf6858463edf953ce890d5529fbb7d14af0deab3db04922d3c7be4a"
+    },
+    "PGF/dev": {
+      "path": "cohorts/PGF/dev.jsonl",
+      "n": 2092,
+      "clip_counts": {
+        "1": 1980,
+        "0": 112
+      },
+      "ids_labels_sha256": "57878d4b58937fb65b217ce08bf9b8e468c05f49a398d2e23320c3aa44ab1f0e"
+    },
+    "PGF/test": {
+      "path": "cohorts/PGF/test.jsonl",
+      "n": 2082,
+      "clip_counts": {
+        "1": 1970,
+        "0": 112
+      },
+      "ids_labels_sha256": "c7251a618488ec8c291d614604860add37d86d0f50fc4287603c9951b9ae0c94"
+    }
+  },
+  "selected_checkpoints": [
+    {
+      "source": "FAV",
+      "branch": "artifact",
+      "modality": "video",
+      "path": "weights/FAV/artifact/video/best.pt",
+      "sha256": "6143cae4bf1a0de1320cdb35cdadca1e73835aca6ec4c8595d9993aea4fcd185",
+      "selection_evidence": "FAV P2 RUN assets"
+    },
+    {
+      "source": "FAV",
+      "branch": "emotion",
+      "modality": "video",
+      "path": "weights/FAV/emotion/video/best.pt",
+      "sha256": "89124e112a8c75460647e3e4487d336f3e9028e535249f0e3ee45e0e022c814e",
+      "selection_evidence": "FAV original COMPLETED files"
+    },
+    {
+      "source": "AVDF1M",
+      "branch": "emotion",
+      "modality": "video",
+      "path": "weights/AVDF1M/emotion/video/best.pt",
+      "sha256": "385d34ec58afe057010a60d75bf01d4fea6b7ee224ca280855441db37f3abed6",
+      "selection_evidence": "AVDF1M final RUN emotion_models"
+    },
+    {
+      "source": "FAV",
+      "branch": "artifact",
+      "modality": "audio",
+      "path": "weights/FAV/artifact/audio/best.pt",
+      "sha256": "b6ae9d52464285e17679f5201ba52679d2897749585fff5ad43d4f9aed3014c9",
+      "selection_evidence": "FAV P2 RUN assets"
+    },
+    {
+      "source": "FAV",
+      "branch": "emotion",
+      "modality": "audio",
+      "path": "weights/FAV/emotion/audio/best.pt",
+      "sha256": "8983dbef3d1ad0841781df7c9710afaf4ed4341bc7530a935bfda1542765c87e",
+      "selection_evidence": "FAV original COMPLETED files"
+    },
+    {
+      "source": "AVDF1M",
+      "branch": "emotion",
+      "modality": "audio",
+      "path": "weights/AVDF1M/emotion/audio/best.pt",
+      "sha256": "b81dc23acd2706cbb3183f3b4d7ec3e387a8e12a0ffd1e92f397863c413cffb3",
+      "selection_evidence": "AVDF1M final RUN emotion_models"
+    },
+    {
+      "source": "AVDF1M",
+      "branch": "artifact",
+      "modality": "video",
+      "path": "weights/AVDF1M/artifact/video/best_state_dict.pth",
+      "sha256": "52b6c4601691ea675608f584fc2b893d54e74ce54f1c4a72062585767cfcce18",
+      "selection_evidence": "AVDF1M workstation compatibility bundle"
+    },
+    {
+      "source": "AVDF1M",
+      "branch": "artifact",
+      "modality": "audio",
+      "path": "weights/AVDF1M/artifact/audio/best_state_dict.pth",
+      "sha256": "546f273dce1808826055f4645e001aa3da8afb20c048946e3be93ef7212a86a1",
+      "selection_evidence": "AVDF1M workstation compatibility bundle"
+    },
+    {
+      "source": "PGF",
+      "branch": "artifact",
+      "modality": "video",
+      "path": "weights/PGF/artifact/video/best.pt",
+      "sha256": "df78f0059532d578f0ed4e8f139a984352a9d0f3c6e615bebab6f0103e697331",
+      "selection_evidence": "PGF MODELS_SELECTED"
+    },
+    {
+      "source": "PGF",
+      "branch": "artifact",
+      "modality": "audio",
+      "path": "weights/PGF/artifact/audio/best.pt",
+      "sha256": "5bab015ad43c2d5873dce2a1fb5b4a7aab64d943530b18286bae37425ed9ee08",
+      "selection_evidence": "PGF MODELS_SELECTED"
+    },
+    {
+      "source": "PGF",
+      "branch": "emotion",
+      "modality": "video",
+      "path": "weights/PGF/emotion/video/best.pt",
+      "sha256": "06c9b81d25319f3d8f563cf33ec5a90549889537974fdedf46872b92c5a59f90",
+      "selection_evidence": "PGF MODELS_SELECTED"
+    },
+    {
+      "source": "PGF",
+      "branch": "emotion",
+      "modality": "audio",
+      "path": "weights/PGF/emotion/audio/best.pt",
+      "sha256": "ec3adde12ecb25528cef8c69eff7d45f147745cfac434f79deb1420b0a417c16",
+      "selection_evidence": "PGF MODELS_SELECTED"
+    }
+  ],
+  "available_main_metric_rows": 54,
+  "expected_main_metric_rows": 63,
+  "missing_evaluations": [
+    {
+      "source": "FAV",
+      "target": "FAV",
+      "method": "MSOC",
+      "reason": "Audited ZIP on E: is not available; summary is retained separately"
+    },
+    {
+      "source": "FAV",
+      "target": "AVDF1M",
+      "method": "MSOC",
+      "reason": "Audited ZIP on E: is not available; summary is retained separately"
+    },
+    {
+      "source": "FAV",
+      "target": "PGF",
+      "method": "MSOC",
+      "reason": "Audited ZIP on E: is not available; summary is retained separately"
+    },
+    {
+      "source": "AVDF1M",
+      "target": "FAV",
+      "method": "MSOC",
+      "reason": "Audited ZIP on E: is not available; summary is retained separately"
+    },
+    {
+      "source": "AVDF1M",
+      "target": "AVDF1M",
+      "method": "MSOC",
+      "reason": "Audited ZIP on E: is not available; summary is retained separately"
+    },
+    {
+      "source": "AVDF1M",
+      "target": "PGF",
+      "method": "MSOC",
+      "reason": "Audited ZIP on E: is not available; summary is retained separately"
+    },
+    {
+      "source": "PGF",
+      "target": "FAV",
+      "method": "MSOC",
+      "reason": "Audited ZIP on E: is not available; summary is retained separately"
+    },
+    {
+      "source": "PGF",
+      "target": "AVDF1M",
+      "method": "MSOC",
+      "reason": "Audited ZIP on E: is not available; summary is retained separately"
+    },
+    {
+      "source": "PGF",
+      "target": "PGF",
+      "method": "MSOC",
+      "reason": "Audited ZIP on E: is not available; summary is retained separately"
+    }
+  ],
+  "missing_msoc_checkpoints": [
+    "FAV",
+    "AVDF1M",
+    "PGF"
+  ],
+  "msoc_user_decision": "Experiment code only; weights not supplied",
+  "evaluator_scope": "Portable saved-prediction point metrics; no model execution",
+  "supplementary_scope": "Archived original analyses, draws, predictions and code; not a new independent end-to-end runner",
+  "validation": {
+    "synthetic_tests": 12,
+    "synthetic_tests_passed": 12,
+    "original_hash_preservation": "PASS",
+    "zip_member_hashes": "PASS",
+    "prediction_id_label_structure": "PASS",
+    "actual_main_metric_recalculation_executed": false,
+    "experiments_executed": false,
+    "standalone_packaged_verifier": "PASS from a working directory outside the repository; all 3529 assets and 18 cohorts verified"
+  },
+  "git_candidates": [
+    "reproduction/paper/README.md",
+    "reproduction/paper/build_package.py",
+    "reproduction/paper/reproduce.py",
+    "reproduction/paper/test_reproduce.py",
+    "reproduction/paper/requirements.txt",
+    "reproduction/paper/GIT_FILES.txt",
+    "reproduction/paper/RELEASE_INDEX.json",
+    "scripts/trainable_or_3way/prepare_subset.py",
+    "requirements-windows.txt",
+    "requirements-windows.lock.txt",
+    "README.md",
+    "QUICKSTART.md",
+    ".gitignore"
+  ]
+}

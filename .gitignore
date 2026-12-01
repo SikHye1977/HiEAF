@@ -202,3 +202,20 @@ Thumbs.db
 **/archive/
 **/archives/
 **/legacy/
+
+# Portable reproduction release: code, documentation and small inventories only.
+!/requirements-windows.txt
+!/requirements-windows.lock.txt
+!/scripts/trainable_or_3way/
+/scripts/trainable_or_3way/*
+!/scripts/trainable_or_3way/prepare_subset.py
+!/reproduction/
+!/reproduction/paper/
+/reproduction/paper/*
+!/reproduction/paper/README.md
+!/reproduction/paper/build_package.py
+!/reproduction/paper/reproduce.py
+!/reproduction/paper/test_reproduce.py
+!/reproduction/paper/requirements.txt
+!/reproduction/paper/GIT_FILES.txt
+!/reproduction/paper/RELEASE_INDEX.json

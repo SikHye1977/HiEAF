@@ -1,0 +1,10 @@
+# Install CUDA torch wheels first; see the setup commands in QUICKSTART.md.
+-r requirements.txt
+funasr==1.2.6
+transformers==4.49.0
+peft==0.14.0
+huggingface-hub==0.28.1
+hsemotion==0.3.0
+timm==0.9.16
+imageio-ffmpeg==0.6.0
+pytest==8.3.5
